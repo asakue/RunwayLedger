@@ -1,0 +1,6 @@
+{
+  "name": "RunwayLedger",
+  "description": "Interactive startup runway, hiring plan, and SaaS unit-economics calculator with live burn rate, zero-cash date, and break-even charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
